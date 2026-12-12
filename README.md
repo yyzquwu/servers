@@ -1,3 +1,7 @@
+> **My fork of [the MCP reference servers](https://github.com/modelcontextprotocol/servers)**
+>
+> I worked on two ways a Windows path can change before it reaches the filesystem server. I proposed [keeping both the configured path and the path returned by `realpath`](https://github.com/modelcontextprotocol/servers/pull/4275) and wrote a [regression test for roots like `file:///c%3A/projects`](https://github.com/modelcontextprotocol/servers/pull/4277).
+
 # Model Context Protocol servers
 
 This repository is a collection of *reference implementations* for the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP), as well as references to community-built servers and additional resources.
